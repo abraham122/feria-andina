@@ -5,7 +5,7 @@ Proyecto MVP para **Feria Andina** (cooperativa «Manos de la Quebrada» y compr
 - **Frontend (`web/`):** React + TypeScript + Redux Toolkit. Uso mobile-first (celulares en feria).
 - **Backend (`api/`):** Node.js + Express con SQL parametrizado.
 - **Testing y CI:** Vitest, Testing Library, Supertest y GitHub Actions.
-- **Documentación:** `docs/plan.md`, `docs/openapi.yaml` y bitácora de uso de IA.
+- **Documentación:** `docs/plan.md`, `docs/openapi.yaml`, `docs/comparativa-m1.md` y bitácora de uso de IA.
 
 ## Comandos habituales
 - Instalar dependencias: `npm install` (o por subproyecto en `web/` y `api/`).
@@ -17,7 +17,7 @@ Proyecto MVP para **Feria Andina** (cooperativa «Manos de la Quebrada» y compr
 - **TypeScript:** Tipado estricto; **no usar `any`**.
 - **SQL y seguridad:** Usar siempre consultas parametrizadas. Nunca guardar secretos, credenciales ni archivos `.env` en el repositorio.
 - **API y contratos:** Respetar y actualizar `docs/openapi.yaml` cuando cambien rutas, parámetros o respuestas.
-- **Git:** Trabajar en ramas por historia/tarea (`feature/...`) y hacer commits pequeños y claros (preferentemente Conventional Commits).
+- **Git:** Trabajar en ramas por historia/tarea (`feature/...` o `feat/...`) y hacer commits pequeños y claros (preferentemente Conventional Commits).
 - **Alcance:** No inventar funcionalidades fuera del brief/MVP (pagos en línea, envíos con seguimiento, notificaciones push ni app nativa).
 
 ## Qué NO debe hacer la IA
