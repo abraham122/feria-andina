@@ -1,0 +1,17 @@
+# Dependencias y entornos
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Builds y tests
+web/dist/
+api/dist/
+coverage/
+*.log
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
